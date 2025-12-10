@@ -1,0 +1,1 @@
+To run this game, run goomba.py
