@@ -1,0 +1,1 @@
+The goombas seem to accelerate and adjust their angle about halfway. Maybe if goomba x position > halfway x adjust the x offset and add a y offset
