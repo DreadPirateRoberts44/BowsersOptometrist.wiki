@@ -1,8 +1,8 @@
 Program reaches A rank, and seems to run perfectly.
 The timer after A rank is extremely tight.
 Ways to improve:
--optimize the sleep when dragging. Seemingly needed to register the drag, but is a bottleneck
--don't screenshot broque every loop, only when needed. 
--potentially all these programs are getting slowed by the volume of screenshots taken, so potentially throttle.
--identify more than one bomb per screenshot - this is likely possible, but doubtful how efficient it would be. It would also require a lot of specific alignment handling
--skip bombs that are already aligned with broque. This would require being able to detect covered bombs, which might be more expensive than its worth, and also would cause trickier alignment.
+* optimize the sleep when dragging. Seemingly needed to register the drag, but is a bottleneck
+* don't screenshot broque every loop, only when needed. 
+* potentially all these programs are getting slowed by the volume of screenshots taken, so potentially throttle.
+* identify more than one bomb per screenshot - this is likely possible, but doubtful how efficient it would be. It would also require a lot of specific alignment handling
+* skip bombs that are already aligned with broque. This would require being able to detect covered bombs, which might be more expensive than its worth, and also would cause trickier alignment.
