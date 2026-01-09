@@ -1,3 +1,3 @@
 Welcome to the BowsersOptometrist wiki!
 
-* review all programs to mess around with pause length
+See [here](https://www.youtube.com/playlist?list=PLXznEO7jV7Ujtlp3kGP7oe-SHcVIcDSOX) for an explanation of the design process.
